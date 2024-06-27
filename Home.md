@@ -1,5 +1,3 @@
-# Welcome to the Bedlessbot wiki!
-
 ## Introduction
 
 Bedlessbot is a Discord bot primarily designed to work on the Bedless Nation Discord server. Its features are highly specialized to enhance the community's experience and integrate with the Official Bedless Nation Website.
